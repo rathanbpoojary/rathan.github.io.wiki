@@ -4,7 +4,11 @@ Applozic-Web-Plugin (Standard)
       
 --         
 
- **Welcome to the Applozic-Web-Plugin**    
+ **Welcome to the Applozic-Web-Plugin**        
+
+
+
+
 
 
  
